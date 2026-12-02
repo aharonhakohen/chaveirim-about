@@ -1,11 +1,11 @@
 {
-  "version": "1.0.3",
-  "title": "Align SMS Terms & Add Brand Support Email for 10DLC Carrier Verification",
-  "releasedAt": "2026-12-01",
-  "summary": "Updates https://about.cjchaveirim.org so the SMS Terms page matches Chaveirim of Central Jersey's approved 10DLC Charity verbal consent workflow and displays the official brand support email (techsupport@cjchaveirim.org) for carrier verification.",
+  "version": "1.0.4",
+  "title": "Publish Verbatim 10DLC Verbal Opt-In Script, Double Opt-In Flow, Full SMS Privacy Disclosures & EIN Verification",
+  "releasedAt": "2026-12-02",
+  "summary": "Updates https://about.cjchaveirim.org so the homepage, Privacy Policy, and SMS Terms & Conditions match every Telnyx and carrier 10DLC Charity campaign requirement verbatim—including the full spoken verbal opt-in script, double opt-in YES flow for charitable solicitations, complete no-selling/no-sharing text-originator privacy verbiage, all five messaging use cases, Banquest donation security details, and IRS 501(c)(3) EIN 43-1987913.",
   "highlights": [
-    "Updated /terms/ to reflect single-method verbal phone opt-in at (732) 370-2229, include the required 'Donations will be solicited.' charity disclosure, and remove outdated references to web-portal opt-in.",
-    "Added the official brand contact email (techsupport@cjchaveirim.org) to the homepage contact card, footer, Privacy Policy, SMS Terms, and JSON-LD schema.",
-    "Aligned Privacy Policy operational messaging description with the approved 10DLC Charity campaign."
+    "Updated /terms/ to 'SMS Terms & Conditions' with the complete verbatim verbal phone consent script, the double opt-in YES confirmation flow for charitable updates, Banquest payment security and IRS 501(c)(3) EIN 43-1987913 accreditation details, and all five messaging categories.",
+    "Updated /privacy/ with explicit 'sold or shared' language and Telnyx's complete text messaging originator opt-in data exclusion wording, aligned across all five messaging categories.",
+    "Added Federal Tax ID (EIN 43-1987913) to the homepage Organization & Corporate Details card, JSON-LD schema, and legal footers, and updated Terms link labels to 'SMS Terms & Conditions'."
   ]
 }

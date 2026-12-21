@@ -1,11 +1,12 @@
 {
-  "version": "1.0.4",
-  "title": "Publish Verbatim 10DLC Verbal Opt-In Script, Double Opt-In Flow, Full SMS Privacy Disclosures & EIN Verification",
-  "releasedAt": "2026-12-02",
-  "summary": "Updates https://about.cjchaveirim.org so the homepage, Privacy Policy, and SMS Terms & Conditions match every Telnyx and carrier 10DLC Charity campaign requirement verbatim—including the full spoken verbal opt-in script, double opt-in YES flow for charitable solicitations, complete no-selling/no-sharing text-originator privacy verbiage, all five messaging use cases, Banquest donation security details, and IRS 501(c)(3) EIN 43-1987913.",
+  "version": "1.0.5",
+  "title": "Update Donate Links Across Site to Official donate.cjchaveirim.org Domain",
+  "releasedAt": "2026-12-20",
+  "summary": "Updates all navigation, call-to-action, contact, footer, and documentation Donate links on https://about.cjchaveirim.org to point to the official Chaveirim of Central Jersey donation portal at https://donate.cjchaveirim.org/, while keeping all Banquest payment security disclosures, 10DLC messaging terms, and IRS 501(c)(3) EIN 43-1987913 accreditation details intact.",
   "highlights": [
-    "Updated /terms/ to 'SMS Terms & Conditions' with the complete verbatim verbal phone consent script, the double opt-in YES confirmation flow for charitable updates, Banquest payment security and IRS 501(c)(3) EIN 43-1987913 accreditation details, and all five messaging categories.",
-    "Updated /privacy/ with explicit 'sold or shared' language and Telnyx's complete text messaging originator opt-in data exclusion wording, aligned across all five messaging categories.",
-    "Added Federal Tax ID (EIN 43-1987913) to the homepage Organization & Corporate Details card, JSON-LD schema, and legal footers, and updated Terms link labels to 'SMS Terms & Conditions'."
+    "Updated all four Donate links on the homepage (header navigation, hero call-to-action button, 24/7 Dispatch & Contact card showing donate.cjchaveirim.org, and footer) to https://donate.cjchaveirim.org/.",
+    "Updated header and footer Donate links on both the Privacy Policy (/privacy/) and SMS Terms & Conditions (/terms/) pages to https://donate.cjchaveirim.org/.",
+    "Updated the SMS Terms & Conditions donation disclosure link to https://donate.cjchaveirim.org/ while preserving the verbatim 10DLC Banquest payment security statement and IRS 501(c)(3) EIN 43-1987913 accreditation wording.",
+    "Updated README.md to document that root cjchaveirim.org forwards to https://donate.cjchaveirim.org/ (secured through Banquest)."
   ]
 }

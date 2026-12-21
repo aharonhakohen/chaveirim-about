@@ -1,12 +1,11 @@
-{
-  "version": "1.0.5",
-  "title": "Update Donate Links Across Site to Official donate.cjchaveirim.org Domain",
-  "releasedAt": "2026-12-20",
-  "summary": "Updates all navigation, call-to-action, contact, footer, and documentation Donate links on https://about.cjchaveirim.org to point to the official Chaveirim of Central Jersey donation portal at https://donate.cjchaveirim.org/, while keeping all Banquest payment security disclosures, 10DLC messaging terms, and IRS 501(c)(3) EIN 43-1987913 accreditation details intact.",
+﻿{
+  "version": "1.0.6",
+  "title": "Revert to Classic Flat 2D Chaveirim of Central Jersey Shield",
+  "releasedAt": "2026-12-21",
+  "summary": "Replaces the 3D brushed-steel/beveled enamel badge across the public Chaveirim of Central Jersey website, Open Graph preview image, favicons, Apple Touch icon, and 256x256 branded calling logo assets with the classic flat 2D Chaveirim of Central Jersey shield.",
   "highlights": [
-    "Updated all four Donate links on the homepage (header navigation, hero call-to-action button, 24/7 Dispatch & Contact card showing donate.cjchaveirim.org, and footer) to https://donate.cjchaveirim.org/.",
-    "Updated header and footer Donate links on both the Privacy Policy (/privacy/) and SMS Terms & Conditions (/terms/) pages to https://donate.cjchaveirim.org/.",
-    "Updated the SMS Terms & Conditions donation disclosure link to https://donate.cjchaveirim.org/ while preserving the verbatim 10DLC Banquest payment security statement and IRS 501(c)(3) EIN 43-1987913 accreditation wording.",
-    "Updated README.md to document that root cjchaveirim.org forwards to https://donate.cjchaveirim.org/ (secured through Banquest)."
+    "Replaced assets/logo.png and assets/og-badge.png with the classic flat 2D Chaveirim of Central Jersey shield.",
+    "Replaced favicon.png, favicon.ico, and assets/apple-touch-icon.png with the classic flat 2D shield.",
+    "Replaced assets/branded-call-logo-256.png and 32-bit uncompressed assets/branded-call-logo-256.bmp with the classic flat 2D shield."
   ]
 }
